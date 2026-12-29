@@ -27115,3 +27115,8 @@ ts,kind,dir,amount,token,counterparty,clmm,sig
 1798479105,transfer,in,5.99,USDC,2xX7UwVqwHFPhvgBmE3zTUQWKrkH3whzyanKx1ftAu2W,0,4Htr66fjwtzSrQSZuw7z
 1798495610,transfer,in,0.001111,USDC,BsAGFddHvzrzTYB6f7ipQGt95CLMgwfDsHWBrVqvgwDw,0,3sGZR2nHhUSXScdv54Hq
 1798495649,transfer,in,0.001111,USDC,BsAGFddHvzrzTYB6f7ipQGt95CLMgwfDsHWBrVqvgwDw,0,36fca1AbzBay7Eqd4KMT
+1798522510,transfer,in,0.001111,USDC,BsAGFddHvzrzTYB6f7ipQGt95CLMgwfDsHWBrVqvgwDw,0,G5EqvoKs8SuizqUmEYah
+1798523273,transfer,in,5.99,USDC,9tNxw7AjDqhYGVkPaQF6tFkepcgZsoBpKvrmd2ncYCVj,0,5A3EWBCKwLWiQWuY7pr4
+1798535432,transfer,in,61.99,USDC,GoZAbNWQDsWEqvmy8vZGtc13VVVsJbpg27ghQ3KBQJ69,0,2m1rNVQoxt9sBdengv7U
+1798536179,transfer,in,61.99,USDC,GoZAbNWQDsWEqvmy8vZGtc13VVVsJbpg27ghQ3KBQJ69,0,5k1Xj8NoFo9npMbSizvH
+1798541540,transfer,in,0.28,USDC,9XaYPphRmwDDuvuMADphJDuHzrfT1czDZZ6D8A8NXvRn,0,3tmq3mRKiaWCkpkfhvqW
